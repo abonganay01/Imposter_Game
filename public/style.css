@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1f1f2e, #2a2a3d);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #111;
+  padding: 25px;
+  border-radius: 12px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0,0,0,.6);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #857dff;
+}
+
+.card {
+  background: #222;
+  padding: 30px;
+  border-radius: 12px;
+  font-size: 20px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+#voteOptions button {
+  margin-top: 6px;
+  background: #333;
+}
+
+#voteOptions button.selected {
+  background: #6c63ff;
+}
+
+.hidden {
+  display: none;
+}

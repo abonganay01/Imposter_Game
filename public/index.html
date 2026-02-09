@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Impostor Word Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🕵️ Impostor Word Game</h1>
+
+  <!-- SETUP -->
+  <div id="setup">
+    <label>Players</label>
+    <input type="number" id="playersInput" min="3" max="15" value="6" oninput="renderNameInputs()">
+
+    <div id="nameInputs"></div>
+
+    <label>Impostors</label>
+    <input type="number" id="impostorsInput" min="1" max="5" value="2">
+
+    <label>Category</label>
+    <select id="categorySelect">
+      <option>Animals</option>
+      <option>Food</option>
+      <option>Countries</option>
+      <option>Jobs</option>
+      <option>Objects</option>
+      <option>Movies</option>
+      <option>Random</option>
+    </select>
+
+    <label>Timer (minutes)</label>
+    <input type="number" id="timerInput" min="1" max="10" value="3">
+
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <!-- ROLE VIEW -->
+  <div id="playerView" class="hidden">
+    <h2 id="playerTitle"></h2>
+    <div class="card" onclick="revealRole()">
+      <p id="roleText">Tap to reveal role</p>
+    </div>
+    <button onclick="nextPlayer()">Next Player</button>
+  </div>
+
+  <!-- TIMER -->
+  <div id="timerView" class="hidden">
+    <h2>⏱️ Discussion Time</h2>
+    <p id="timerText"></p>
+  </div>
+
+  <!-- VOTING -->
+  <div id="voteView" class="hidden">
+    <h2 id="voteTitle"></h2>
+    <div id="voteOptions"></div>
+    <button onclick="submitVote()">Submit Vote</button>
+  </div>
+
+  <!-- END -->
+  <div id="endView" class="hidden">
+    <h2 id="endTitle"></h2>
+    <p id="revealText"></p>
+    <button onclick="location.reload()">Restart</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
